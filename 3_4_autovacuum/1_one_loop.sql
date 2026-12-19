@@ -1,6 +1,6 @@
 -- Один прогон. Вызывается основным файлом через \ir
 -- Переменные table_name, update_mode и repeat_number задаёт основной файл
-\echo table name :table_name mode :update_mode repeat :repeat_number
+\echo table_name: :table_name mode: :update_mode repeat: :repeat_number
 
 SELECT pg_stat_clear_snapshot();
 TRUNCATE pg_temp.lab_before;
